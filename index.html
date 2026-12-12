@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05030D">
+  <title>Happy Birthday | Netuuu Darling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500;600&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-opening">
+  <div class="loading-screen" id="loadingScreen" aria-hidden="true">
+    <div class="loading-heart">🫀</div>
+    <div class="loading-line"><span></span></div>
+  </div>
+
+  <div class="ambient" aria-hidden="true">
+    <div class="moon-glow"></div>
+    <div class="crescent"></div>
+    <div class="ambient-haze haze-one"></div>
+    <div class="ambient-haze haze-two"></div>
+  </div>
+
+  <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+  <div class="particles-layer" id="particlesLayer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Go to the beginning">
+      <span class="brand-mark">N</span>
+      <span class="brand-name">Netuuu</span>
+    </a>
+    <div class="page-counter" aria-label="Page 1 of 10">
+      <span>01</span>
+      <span class="counter-line"></span>
+      <span>10</span>
+    </div>
+  </header>
+
+  <main class="opening">
+    <section class="opening-copy" aria-labelledby="openingTitle">
+      <p class="eyebrow reveal">A little world made only for you</p>
+      <h1 id="openingTitle" class="opening-title reveal">
+        mine <span>Netuuu darling</span>
+      </h1>
+      <p class="opening-subtitle reveal">Every heartbeat led me to this moment.</p>
+      <a class="journey-button reveal" href="page2.html">
+        <span>Start Our Journey</span>
+        <span class="button-arrow" aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <div class="orbital-wrap" aria-hidden="true">
+      <div class="moon-orbit orbit-one"></div>
+      <div class="moon-orbit orbit-two"></div>
+      <div class="moon-heart">♥</div>
+    </div>
+  </main>
+
+  <div class="bottom-note">
+    <span class="scroll-dot"></span>
+    <span>Made with all my heart</span>
+  </div>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Play background music" aria-pressed="false">
+    <span class="music-bars" aria-hidden="true">
+      <i></i><i></i><i></i>
+    </span>
+    <span class="music-label">Music</span>
+  </button>
+  <audio id="bgMusic" loop preload="metadata">
+    <source src="assets/music/background-music.wav" type="audio/wav">
+  </audio>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

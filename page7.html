@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05030D">
+  <title>Your Birthday Celebration | Netuuu Darling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500;600&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="inner-page celebration-page">
+  <div class="loading-screen" id="loadingScreen" aria-hidden="true"><div class="loading-heart">🫀</div><div class="loading-line"><span></span></div></div>
+  <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+  <div class="particles-layer" id="particlesLayer" aria-hidden="true"></div>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Go to the beginning"><span class="brand-mark">N</span><span class="brand-name">Netuuu</span></a>
+    <div class="page-counter"><span>07</span><span class="counter-line"></span><span>10</span></div>
+  </header>
+  <main class="celebration-main">
+    <div class="celebration-heading reveal"><p class="eyebrow">Make a wish</p><h1 class="page-title">Your birthday <span>celebration</span></h1></div>
+    <div class="balloon balloon-left"></div><div class="balloon balloon-right"></div>
+    <div class="cake-wrap reveal" id="cakeWrap">
+      <div class="candles" aria-label="Three lit birthday candles">
+        <i><span class="flame"></span></i><i><span class="flame"></span></i><i><span class="flame"></span></i>
+      </div>
+      <div class="cake"><div class="cake-top"></div><div class="cake-body"><span></span><span></span><span></span><span></span><span></span></div><div class="cake-base"></div></div>
+      <div class="cake-plate"></div>
+    </div>
+    <button class="blow-button journey-button" id="blowButton" type="button"><span>Blow the candles</span><span class="button-arrow" aria-hidden="true">♡</span></button>
+  </main>
+  <nav class="page-nav" aria-label="Page navigation">
+    <a class="nav-prev" href="page6.html" aria-label="Previous page"><span>←</span></a>
+    <div class="nav-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i class="active"></i><i></i><i></i><i></i></div>
+    <a class="nav-next" href="page8.html" aria-label="Next page"><span>Surprise</span><span>→</span></a>
+  </nav>
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Play background music" aria-pressed="false"><span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="music-label">Music</span></button>
+  <audio id="bgMusic" loop preload="metadata"><source src="assets/music/background-music.wav" type="audio/wav"></audio>
+  <script src="js/main.js"></script>
+</body>
+</html>
